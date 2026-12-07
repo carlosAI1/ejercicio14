@@ -6,7 +6,7 @@ require __DIR__ . '/../vendor/autoload.php';
 // declaramos
 $app = AppFactory::create();
 // ruta desde el servidor
-$app->setBasePath("/UD5CARLOS/ejercicio14/public");
+$app->setBasePath("/ejercicio14/public");
 // añadir el middlewear
 $app -> addBodyParsingMiddleware();
 $app -> addRoutingMiddleware();

@@ -12,7 +12,7 @@ $lib = new db_lib();
 
 $app = AppFactory::create();
 // ruta servidor
-$app->setBasePath("/UD5CARLOS/ejercicio14/public");
+$app->setBasePath("/ejercicio14/public");
 
 // middleware
 $app -> addBodyParsingMiddleware();
